@@ -1,0 +1,65 @@
+[speaker_A] [00:00]
+What we can do, you can just quantum product master and do a fair clause that where G bucket code or G bucket description is null. Let's try to do that. So ideally this is a pass test case as well. But I just want to make you understand that this is the complete logic that that is currently in place in our system. Select. These two, three columns I need to you know, select. Yeah, just do write them that where code type is null or product description is null or G bucket that three columns or null. Just do use the or condition. And you can do a select star. No need of doing a group by you can just do a select star. Because I want to just make you understand that how the actual data looks alike and then you can understand that. How do you want to test that scenario. It. Code?
+
+[speaker_B] [01:50]
+I think these two columns are sufficient or I have to this third column also
+
+[speaker_A] [01:55]
+maybe you can write a third column. I think these are sufficient. You can run. Just run this query and you can also mention the code type is null. No need of mentioning equals to. I think both remains the same, right? No problem. Yeah, it's null. Yeah, just run this query. Yeah. So you. You can see here that all attribute columns other than this code and code type if you scroll to the right side.
+
+[speaker_B] [02:26]
+Yes, all the.
+
+[speaker_A] [02:29]
+Yeah. So why they are null? Because none. Because no inserted user has provided their information. But we have added them from the XPO source or maybe from the drug reference source. If you can just filter do a sorting on the source column. Source column. Let's just do a sort by clicking on them.
+
+[speaker_B] [02:57]
+Source. Okay.
+
+[speaker_A] [02:59]
+Yeah, the last third column. Yes. Yeah, just do a sort. Yeah.
+
+[speaker_B] [03:08]
+Okay.
+
+[speaker_A] [03:08]
+So if you could see. So based on the reference sources, based on the raw data sets these were identified but their attribute information is remaining null because we are not allowed to populate attribute because we do not have the validation the complete validated information for their attributes. So how they are going to be populated whenever insulate user would provide a a file. Suppose you can go to the reference side. Just see the what is written in the code value of record number one. So suppose this code number one. Okay. 029 something. So when inserted user provide this code in the RAW file and they populate all these columns Code name generic name manufacture. Then our logic would populate that information in the in the cold table and clean table that now this record has become active and the previous one has become inactive.
+
+[speaker_B] [03:56]
+Okay.
+
+[speaker_A] [03:58]
+Okay. So this is the complete story. So what we believe is these two test cases are the the past scenario you can just modify Your queries and the discussion that we had. This is the understanding that you pull out of this.
+
+[speaker_B] [04:12]
+Okay. Okay. Okay. I will look into those okay. Both of these two cases and mark them as pass if I.
+
+[speaker_A] [04:19]
+Yeah. You can let me know if you have any questions we can discuss further as well. But I just want to. I was just seeing that what is the scenario of these two. So Aditya, were there any. Any further failed scenarios that you wanted to discuss?
+
+[speaker_B] [04:32]
+Not for the PRD cases. I think there are some left also I will look into. Okay. From. From the end.
+
+[speaker_A] [04:41]
+So what you can do this
+
+[speaker_B] [04:42]
+is PRD06 is left only.
+
+[speaker_A] [04:45]
+Okay. Yeah. Can you just quickly show me the test case if you can see if everything is looking fine or not. Prdc06
+
+[speaker_B] [04:52]
+I need to have a mock data also to test that test cases and not tested those that particular test case. So I think there is not not any huddle between huddle to test.
+
+[speaker_A] [05:07]
+So do you know how to prepare that file product master file? Because in the S3 bucket you have to upload the file and then you can run the you that job automatically it's run and then you can see how the information is looking upon.
+
+[speaker_B] [05:19]
+Yes mother. Since I connected with my co forge internal team members to look into this so I'll be taking help. Yes,
+
+[speaker_A] [05:27]
+got it. So okay. What is the check that we are doing in this 06 code number? It is them. So description validates when a product classification is corrected and backfilled current and approved historical the gold data shows up to the classification. Okay, got it. So you can see those records that. Can you just come to my screen I can quickly explain you the flow that how the information getting appended in the history and then intercooled. Please let me know if my screen is visible.
+
+[speaker_B] [05:59]
+Yes.
