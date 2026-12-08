@@ -1,0 +1,30 @@
+Murali Krishna Singathi
+0 minutes 3 seconds0:03
+Murali Krishna Singathi 0 minutes 3 seconds
+So, what for the marking data?
+Murali Krishna Singathi 0 minutes 7 seconds
+Madhu shared one document, right?
+AP
+
+Aditya Pandey
+0 minutes 10 seconds0:10
+Aditya Pandey 0 minutes 10 seconds
+Yes.
+MS
+
+Murali Krishna Singathi
+0 minutes 11 seconds0:11
+Murali Krishna Singathi 0 minutes 11 seconds
+So, okay, when I go through that, and the simple process it was creating is backing up with the existing cleaner data, then adding the additional records, then running the actual jobs, then we are validating the data, landed to the file and curated.
+Murali Krishna Singathi 0 minutes 30 seconds
+Okay, that is additional point, like whatever the data you are putting as an additional input, the expected behaviour we need to validate.
+Murali Krishna Singathi 0 minutes 39 seconds
+Okay, once we capture the evidence, like, okay, the address supposed to be the new address which I'm going to insert, right? So after verifying, okay, that should be the file address. So if that is a test scenario, so that was already ran through the pipeline, where we verify the tables.
+Murali Krishna Singathi 1 minute
+OK, that is with the mock data.
+Murali Krishna Singathi 1 minute 3 seconds
+Now we need to revert the files, revert the tables, right? So after taking the screenshot of the evidence, what we do, we'll revert the clean data to the previous version because you have modified a few records.
+Murali Krishna Singathi 1 minute 19 seconds
+Right, so those should be reverted, and the mock data we need to delete, and also it will delete the backup of the files. OK, that's what the whole notebook works. OK, so there are a few, you see the step.
+Murali Krishna Singathi 1 minute 38 seconds
+Cell 5 step 2.
